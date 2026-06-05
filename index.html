@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>В СИБИРИ РОС — сибирский бренд одежды и швейное ателье в Тобольске</title>
+<meta name="description" content="«В СИБИРИ РОС» — сибирский бренд одежды из Тобольска: мерч с тобольскими принтами и машинной вышивкой, индивидуальный пошив, ремонт, работа с мехом и кожей, массовый пошив от 10 единиц и курсы кройки и шитья." />
+<meta name="theme-color" content="#111111" />
+<meta name="keywords" content="сибирский бренд одежды, Тобольск, мерч, пошив, ремонт одежды, мех и кожа, курсы кройки и шитья, В Сибири рос" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:title" content="В СИБИРИ РОС — сибирский бренд одежды из Тобольска" />
+<meta property="og:description" content="Носибельная гордость за Сибирь: мерч с тобольскими принтами и машинной вышивкой, индивидуальный пошив, ремонт, мех и кожа, курсы." />
+<!-- заменить владельцу: ссылка на фото лукбука для превью при репосте -->
+<!-- <meta property="og:image" content="https://ВАШ-САЙТ/og-lookbook.jpg" /> -->
+
+<!-- Favicon: знак-лапа -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23111111'/%3E%3Cg fill='%23E2552B'%3E%3Cpath d='M50 50c15 0 28 9 28 22 0 14-12 22-28 22S22 86 22 72c0-13 13-22 28-22z'/%3E%3Cellipse cx='23' cy='42' rx='8' ry='11' transform='rotate(-22 23 42)'/%3E%3Cellipse cx='40' cy='30' rx='8.5' ry='12' transform='rotate(-9 40 30)'/%3E%3Cellipse cx='60' cy='30' rx='8.5' ry='12' transform='rotate(9 60 30)'/%3E%3Cellipse cx='77' cy='42' rx='8' ry='11' transform='rotate(22 77 42)'/%3E%3C/g%3E%3C/svg%3E" />
+
+<!-- Google Fonts: Unbounded (дисплейный) + Golos Text (body) — обе с кириллицей -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   ДИЗАЙН-СИСТЕМА (CSS-переменные / токены)
+   Тема: сибирский стритвир × хэритейдж.
+   Чёрный/белый + рыжий акцент + дозированный фолк-мультиколор.
+   ============================================================ */
+:root{
+  /* База */
+  --black:#111111;
+  --ink:#1b1714;          /* основной тёмный текст */
+  --offwhite:#F6F2EC;     /* тёплый светлый фон */
+  --white:#FFFFFF;
+  --card-dark:#191512;    /* тёмная карточка/медиа */
+
+  /* Сигнатурный акцент */
+  --rust:#E2552B;
+  --rust-deep:#C8431E;
+
+  /* Фолк-мультиколор (хохлома/городец) — дозированно */
+  --folk-red:#C5322B;
+  --folk-ochre:#D69A2D;
+  --folk-green:#2E7D4F;
+  --folk-blue:#2A5C9A;
+
+  /* Текст/линии */
+  --muted:#6f655a;        /* приглушённый текст на светлом */
+  --muted-light:#cfc4b6;  /* приглушённый на тёмном */
+  --line:#e4ddd1;         /* hairline на светлом */
+  --line-dark:rgba(255,255,255,.14);
+
+  /* Тени */
+  --shadow-sm:0 2px 10px rgba(17,17,17,.07);
+  --shadow-md:0 14px 34px rgba(17,17,17,.14);
+  --shadow-lg:0 30px 70px rgba(17,17,17,.30);
+
+  /* Типографика */
+  --font-display:'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --font-body:'Golos Text', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  /* Прочее */
+  --radius:6px;
+  --radius-lg:14px;
+  --maxw:1200px;
+  --gutter:clamp(16px, 4.5vw, 44px);
+}
+
+/* ============================================================
+   БАЗА / RESET
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--font-body);color:var(--ink);background:var(--offwhite);
+  line-height:1.6;font-size:17px;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:800;line-height:1.04;margin:0 0 .4em;letter-spacing:-.01em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:3px}
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Знак-лапа: базовый класс */
+.paw{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:middle}
+
+/* Фолк-трим: вышитая многоцветная лента-разделитель (дозированно) */
+.folk-band{
+  height:9px;width:100%;border:0;margin:0;
+  background:repeating-linear-gradient(90deg,
+    var(--folk-red) 0 16px, var(--folk-ochre) 16px 32px,
+    var(--folk-green) 32px 48px, var(--folk-blue) 48px 64px);
+}
+
+/* «Кикер» — надзаголовок */
+.kicker{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--font-display);font-weight:700;font-size:.72rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--rust);margin-bottom:16px;
+}
+.kicker .paw{width:1.15em;height:1.15em}
+
+/* ============================================================
+   КНОПКИ
+   ============================================================ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+  min-height:50px;padding:.7em 1.6em;border-radius:999px;border:2px solid transparent;
+  font-family:var(--font-display);font-weight:700;font-size:.95rem;letter-spacing:.01em;text-transform:uppercase;
+  transition:transform .14s ease, box-shadow .2s ease, background-color .2s, color .2s, border-color .2s;
+  text-align:center;
+}
+.btn:active{transform:translateY(1px)}
+.btn-rust{background:var(--rust);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-rust:hover{background:var(--rust-deep);transform:translateY(-2px);box-shadow:var(--shadow-md)}
+.btn-dark{background:var(--black);color:#fff}
+.btn-dark:hover{background:#000;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{background:var(--offwhite);transform:translateY(-2px)}
+.btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost-light:hover{background:#fff;color:var(--black);border-color:#fff}
+.btn .paw{width:1.05em;height:1.05em}
+.btn svg.ic{width:18px;height:18px;flex:0 0 auto}
+
+/* ============================================================
+   ШАПКА / НАВИГАЦИЯ (тёмная)
+   ============================================================ */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:60;background:var(--black);
+  transition:box-shadow .3s, padding .3s;padding:14px 0;
+}
+.site-header.scrolled{box-shadow:var(--shadow-md);padding:8px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand .brand-mark{width:40px;height:40px;color:var(--rust);flex:0 0 auto}
+.brand .brand-mark .paw{width:40px;height:40px}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+/* текстовый дубль вордмарка фирменным дисплейным шрифтом (для SEO/доступности).
+   заменить владельцу: готовый вордмарк-логотип (SVG/PNG) можно вставить сюда вместо текста -->*/
+.brand-name{font-family:var(--font-display);font-weight:900;font-size:1.05rem;letter-spacing:.04em;color:#fff}
+.brand-tag{font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);margin-top:4px;font-weight:600}
+
+.nav{display:flex;align-items:center;gap:6px}
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none;margin:0;padding:0}
+.nav-links a{color:#efe7da;padding:10px 13px;border-radius:6px;font-size:.9rem;font-weight:500;transition:background-color .2s,color .2s}
+.nav-links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav .btn{margin-left:10px;min-height:44px;padding:.55em 1.25em;font-size:.82rem}
+
+.burger{display:none;width:48px;height:48px;border:0;background:transparent;border-radius:8px;position:relative;flex:0 0 auto}
+.burger span,.burger span::before,.burger span::after{content:"";position:absolute;left:50%;width:24px;height:2.5px;background:#fff;border-radius:2px;transform:translateX(-50%);transition:transform .25s,opacity .2s}
+.burger span{top:50%;margin-top:-1px}
+.burger span::before{top:-8px}
+.burger span::after{top:8px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{transform:translateX(-50%) translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span::after{transform:translateX(-50%) translateY(-8px) rotate(-45deg)}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative;background:var(--black);color:#fff;overflow:hidden;
+  padding:clamp(120px,17vh,180px) 0 clamp(56px,9vh,96px);
+}
+/* большой водяной знак-лапа */
+.hero-paw{
+  position:absolute;right:-6vw;top:50%;transform:translateY(-50%);
+  width:min(58vw,560px);height:auto;color:#fff;opacity:.05;pointer-events:none;z-index:0;
+}
+.hero-paw .paw{width:100%;height:auto}
+/* тонкая «принтовая» фактура */
+.hero::before{content:"";position:absolute;inset:0;opacity:.05;pointer-events:none;z-index:0;
+  background-image:repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 60px)}
+.hero-inner{position:relative;z-index:2;max-width:880px}
+.hero h1{font-size:clamp(2.4rem,8.5vw,5.4rem);font-weight:900;text-transform:uppercase;margin-bottom:.3em;color:#fff}
+.hero h1 .accent{color:var(--rust)}
+.hero h1 .outline{-webkit-text-stroke:2px #fff;color:transparent;-webkit-text-fill-color:transparent}
+.hero-sub{font-size:clamp(1.05rem,2.3vw,1.32rem);color:#e9e0d2;max-width:58ch;margin-bottom:1.7em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line-dark);
+  border-radius:999px;padding:8px 15px;font-size:.82rem;color:#f0e7d9;font-weight:500;
+}
+.badge .paw{width:1em;height:1em;color:var(--rust)}
+
+/* ============================================================
+   БРЕНД-ТИКЕР (бегущая строка)
+   ============================================================ */
+.ticker{background:var(--rust);color:#fff;overflow:hidden;border-top:3px solid var(--black);border-bottom:3px solid var(--black)}
+.ticker-track{display:flex;width:max-content;will-change:transform;animation:ticker 40s linear infinite}
+.ticker-seq{display:flex;align-items:center;flex:0 0 auto}
+.ticker-item{font-family:var(--font-display);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:1rem;padding:12px 0;display:inline-flex;align-items:center;white-space:nowrap}
+.ticker .paw{width:1em;height:1em;margin:0 22px;flex:0 0 auto}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ============================================================
+   СТАТЫ
+   ============================================================ */
+.stats{background:var(--black);color:#fff;padding:clamp(34px,6vw,56px) 0}
+.stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 16px;text-align:center}
+.stat .num{font-family:var(--font-display);font-weight:900;font-size:clamp(1.9rem,6vw,3rem);color:var(--rust);line-height:1}
+.stat .lbl{color:#d9cfc0;font-size:.92rem;margin-top:8px}
+
+/* ============================================================
+   ОБЩИЕ СЕКЦИИ
+   ============================================================ */
+section{padding:clamp(56px,9vw,108px) 0}
+.section-head{max-width:720px;margin-bottom:clamp(34px,5vw,58px)}
+.section-head.center{margin-inline:auto;text-align:center}
+.section-head h2{font-size:clamp(1.9rem,5.2vw,3.2rem);text-transform:uppercase}
+.section-head p{color:var(--muted);font-size:1.08rem;margin-bottom:0}
+.bg-dark{background:var(--black);color:#efe7da}
+.bg-dark h2,.bg-dark h3{color:#fff}
+.bg-dark .section-head p{color:#cfc4b6}
+
+/* ============================================================
+   МЕРЧ-ВИТРИНА
+   ============================================================ */
+.merch-grid{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
+.merch-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .25s;
+}
+.merch-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md)}
+/* медиа-заглушка в стилистике бренда (тёмная карточка + лапа). заменить владельцу: <img> с фото мерча */
+.merch-media{position:relative;aspect-ratio:4/5;background:var(--card-dark);display:grid;place-items:center;overflow:hidden}
+.merch-media::before{content:"ФОТО МЕРЧА";position:absolute;top:12px;left:12px;font-family:var(--font-display);font-size:.6rem;letter-spacing:.16em;color:#fff;opacity:.6;background:rgba(255,255,255,.08);padding:5px 9px;border-radius:999px}
+.merch-media .paw{width:46%;height:auto;color:#2a221c}
+.merch-media .paw.rust{color:var(--rust);opacity:.85}
+.merch-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.merch-media.has-photo::before{display:none}
+.merch-body{padding:18px 18px 20px;display:flex;flex-direction:column;flex:1}
+.merch-tagline{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--rust);font-weight:700;font-family:var(--font-display);margin-bottom:6px}
+.merch-card h3{font-size:1.12rem;text-transform:none;letter-spacing:0;margin-bottom:6px}
+.merch-card .desc{color:var(--muted);font-size:.9rem;flex:1;margin-bottom:14px}
+.merch-foot{display:flex;flex-direction:column;align-items:stretch;gap:12px;margin-top:auto}
+.merch-foot .btn{width:100%}
+.price{font-family:var(--font-display);font-weight:800;font-size:1.05rem;line-height:1.1}
+.merch-note{text-align:center;margin-top:26px;color:var(--muted);font-size:.95rem}
+.merch-note a{color:var(--rust);font-weight:600;text-decoration:underline}
+
+/* ============================================================
+   МАНИФЕСТ (тёмный)
+   ============================================================ */
+.manifest{position:relative;overflow:hidden}
+.manifest-paw{position:absolute;left:-4vw;bottom:-6vw;width:min(42vw,380px);color:#fff;opacity:.04;pointer-events:none}
+.manifest-inner{position:relative;z-index:2;max-width:820px}
+.manifest h2{font-size:clamp(2rem,6vw,3.6rem);text-transform:uppercase;margin-bottom:.5em}
+.manifest h2 .accent{color:var(--rust)}
+.manifest p{font-size:clamp(1.05rem,2.2vw,1.25rem);color:#e9e0d2;max-width:62ch}
+.manifest .lead{font-size:clamp(1.2rem,2.6vw,1.5rem);color:#fff;font-weight:500}
+.manifest .sign{margin-top:26px;display:flex;align-items:center;gap:14px;color:#cfc4b6;font-size:.95rem}
+.manifest .sign b{color:#fff;font-family:var(--font-display);font-weight:700}
+
+/* ============================================================
+   УСЛУГИ
+   ============================================================ */
+.services-grid{display:grid;gap:18px;grid-template-columns:1fr}
+.service-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:28px 26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .25s,border-color .25s;
+}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--rust)}
+.service-icon{width:54px;height:54px;border-radius:12px;display:grid;place-items:center;margin-bottom:16px;background:var(--black);color:var(--rust)}
+.service-icon svg{width:28px;height:28px}
+.service-card h3{font-size:1.2rem;text-transform:none;letter-spacing:0;margin-bottom:.3em}
+.service-card p{color:var(--muted);font-size:.96rem;flex:1}
+.service-link{margin-top:14px;display:inline-flex;align-items:center;gap:6px;color:var(--rust);font-weight:700;font-size:.92rem;align-self:flex-start;font-family:var(--font-display);text-transform:uppercase;letter-spacing:.04em}
+.service-link svg{width:15px;height:15px;transition:transform .2s}
+.service-link:hover{color:var(--rust-deep)}
+.service-link:hover svg{transform:translateX(4px)}
+.services-bridge{margin-top:26px;text-align:center;color:var(--muted);font-size:1rem}
+.services-bridge b{color:var(--ink)}
+
+/* ============================================================
+   ПОЧЕМУ МЫ (тёмный, буллеты-лапы)
+   ============================================================ */
+.why-grid{display:grid;gap:22px;grid-template-columns:1fr}
+.why-item{display:flex;gap:16px;align-items:flex-start}
+.why-item .paw{width:30px;height:30px;color:var(--rust);flex:0 0 auto;margin-top:2px}
+.why-item h3{font-size:1.12rem;text-transform:none;letter-spacing:0;margin-bottom:.25em}
+.why-item p{margin-bottom:0;color:#cfc4b6;font-size:.96rem}
+
+/* ============================================================
+   ГАЛЕРЕЯ + ЛАЙТБОКС
+   ============================================================ */
+.gallery{display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+.gallery-item{position:relative;border:0;padding:0;margin:0;background:none;border-radius:var(--radius-lg);overflow:hidden;cursor:zoom-in;aspect-ratio:4/5;box-shadow:var(--shadow-sm)}
+.gallery-item:nth-child(3n){aspect-ratio:4/3}
+.ph{position:absolute;inset:0;display:grid;place-items:center;background:var(--card-dark);overflow:hidden;transition:transform .4s ease}
+.ph .paw{width:38%;height:auto;opacity:.9}
+.ph.t1 .paw{color:var(--rust)}
+.ph.t2 .paw{color:#3a2f27}
+.ph.t3 .paw{color:var(--folk-ochre)}
+.ph.t4 .paw{color:#3a2f27}
+.ph.t5 .paw{color:var(--folk-green)}
+.ph.t6 .paw{color:var(--rust)}
+.ph::after{content:"ФОТО РАБОТЫ";position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:var(--font-display);font-size:.62rem;letter-spacing:.18em;color:#fff;opacity:.55}
+.ph-cap{position:absolute;top:12px;left:12px;font-family:var(--font-display);font-size:.66rem;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.4);padding:5px 10px;border-radius:999px;z-index:1}
+.gallery-item:hover .ph{transform:scale(1.05)}
+.gallery-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-zoom{position:absolute;top:12px;right:12px;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.4);display:grid;place-items:center;color:#fff;z-index:2;opacity:0;transition:opacity .2s}
+.gallery-item:hover .gallery-zoom,.gallery-item:focus-visible .gallery-zoom{opacity:1}
+.gallery-zoom svg{width:18px;height:18px}
+.gallery-note{margin-top:18px;color:var(--muted);font-size:.9rem;text-align:center}
+
+.lightbox{position:fixed;inset:0;z-index:120;display:none;place-items:center;padding:24px;background:rgba(10,8,7,.9);backdrop-filter:blur(4px)}
+.lightbox.open{display:grid}
+.lightbox-figure{position:relative;max-width:min(820px,92vw);width:100%}
+.lightbox-stage{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/3;position:relative;background:var(--card-dark)}
+.lightbox-stage img{width:100%;height:100%;object-fit:cover}
+.lightbox-cap{color:#e9e0d2;text-align:center;margin-top:14px;font-size:1rem}
+.lightbox-close{position:absolute;top:-14px;right:-14px;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--black);border:0;display:grid;place-items:center;box-shadow:var(--shadow-md)}
+.lightbox-close svg{width:22px;height:22px}
+.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--black);display:grid;place-items:center;box-shadow:var(--shadow-md)}
+.lightbox-nav svg{width:24px;height:24px}
+.lightbox-prev{left:-10px}
+.lightbox-next{right:-10px}
+
+/* ============================================================
+   КУРСЫ
+   ============================================================ */
+.courses-wrap{display:grid;gap:34px;grid-template-columns:1fr;align-items:center}
+.courses-list{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:14px}
+.courses-list li{display:flex;gap:12px;align-items:flex-start}
+.courses-list .paw{width:20px;height:20px;color:var(--rust);flex:0 0 auto;margin-top:3px}
+.courses-list b{display:block}
+.courses-list span{color:var(--muted);font-size:.95rem}
+.courses-card{background:var(--black);color:#fff;border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-md)}
+.courses-card h3{color:#fff;text-transform:uppercase}
+.courses-card p{color:#cfc4b6}
+.courses-card .btn{width:100%;margin-top:8px}
+
+/* ============================================================
+   ПРОЦЕСС
+   ============================================================ */
+.process{display:grid;gap:18px;grid-template-columns:1fr}
+.process-step{position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px 24px;box-shadow:var(--shadow-sm)}
+.process-step .step-no{font-family:var(--font-display);font-size:2.4rem;font-weight:900;color:var(--rust);line-height:1;display:block;margin-bottom:10px}
+.process-step h3{font-size:1.12rem;text-transform:none;letter-spacing:0;margin-bottom:.3em}
+.process-step p{color:var(--muted);font-size:.94rem;margin-bottom:0}
+
+/* ============================================================
+   ОТЗЫВЫ
+   ============================================================ */
+.reviews-rating{display:flex;align-items:center;justify-content:center;gap:14px;margin-bottom:30px;flex-wrap:wrap}
+.reviews-rating .big{font-family:var(--font-display);font-weight:900;font-size:2.4rem;color:var(--ink)}
+.reviews-rating .stars{color:var(--rust);letter-spacing:3px;font-size:1.3rem}
+.reviews-rating .sub{color:var(--muted);font-size:.92rem}
+.reviews{display:grid;gap:20px;grid-template-columns:1fr}
+.review-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+.review-stars{color:var(--rust);letter-spacing:3px;margin-bottom:12px}
+.review-text{color:var(--ink);flex:1;margin-bottom:18px}
+.review-author{display:flex;align-items:center;gap:12px}
+.review-avatar{width:44px;height:44px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;color:#fff;background:var(--black)}
+.review-name{font-weight:600;line-height:1.2}
+.review-role{font-size:.85rem;color:var(--muted)}
+.reviews-cta{text-align:center;margin-top:30px}
+
+/* ============================================================
+   ФОРМА (тёмная)
+   ============================================================ */
+.lead-wrap{display:grid;gap:34px;grid-template-columns:1fr}
+.lead-intro p{color:#cfc4b6}
+.lead-intro .contacts-mini{margin-top:22px;display:grid;gap:14px}
+.lead-intro .contacts-mini a{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:500}
+.lead-intro .contacts-mini svg{width:22px;height:22px;color:var(--rust);flex:0 0 auto}
+.lead-form{background:var(--offwhite);border-radius:var(--radius-lg);padding:clamp(22px,4vw,36px);box-shadow:var(--shadow-lg);color:var(--ink)}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:600;font-size:.92rem;margin-bottom:7px}
+.field .req{color:var(--rust)}
+.field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:1rem;color:var(--ink);padding:13px 14px;border:1.5px solid var(--line);border-radius:var(--radius);background:#fff;transition:border-color .2s,box-shadow .2s}
+.field textarea{resize:vertical;min-height:110px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--rust);box-shadow:0 0 0 4px rgba(226,85,43,.15)}
+.field .hint{font-size:.82rem;color:var(--muted);margin-top:6px}
+.field .error-msg{display:none;color:#b3261e;font-size:.85rem;margin-top:6px;font-weight:500}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#b3261e}
+.field.invalid .error-msg{display:block}
+.hp-field{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.form-submit{width:100%;margin-top:6px}
+.form-status{margin-top:16px;border-radius:var(--radius);padding:14px 16px;font-size:.95rem;display:none}
+.form-status.show{display:block}
+.form-status.success{background:#e8f3ea;color:#1f6b34;border:1px solid #bfe0c6}
+.form-status.error{background:#fdeceb;color:#9b2620;border:1px solid #f3c9c5}
+.form-status a{font-weight:700;text-decoration:underline}
+.form-consent{font-size:.78rem;color:var(--muted);margin-top:14px;margin-bottom:0}
+
+/* ============================================================
+   КОНТАКТЫ
+   ============================================================ */
+.contacts-grid{display:grid;gap:30px;grid-template-columns:1fr}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.contact-list li{display:flex;gap:16px;align-items:flex-start}
+.contact-ico{flex:0 0 auto;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--black);color:var(--rust)}
+.contact-ico svg{width:24px;height:24px}
+.contact-list .c-label{font-family:var(--font-display);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-bottom:3px}
+.contact-list a:not(.btn),.contact-list .c-value{font-size:1.06rem;font-weight:600;color:var(--ink)}
+.contact-list a:not(.btn):hover{color:var(--rust)}
+.contact-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.hours-table{display:grid;grid-template-columns:auto auto;gap:4px 24px;font-size:.98rem}
+.hours-table .day{color:var(--muted)}
+.map-frame{border:0;width:100%;height:340px;border-radius:var(--radius-lg);box-shadow:var(--shadow-md);background:var(--card-dark)}
+
+/* ============================================================
+   ПОДВАЛ
+   ============================================================ */
+.site-footer{background:var(--black);color:#cfc4b6;padding:54px 0 26px}
+.footer-top{display:grid;gap:30px;grid-template-columns:1fr;margin-bottom:34px}
+.footer-brand .brand{margin-bottom:14px}
+.footer-brand p{color:#cfc4b6;max-width:42ch;font-size:.95rem}
+.footer-social{display:flex;gap:12px;margin-top:16px}
+.footer-social a{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#fff;transition:background-color .2s,color .2s}
+.footer-social a:hover{background:var(--rust);color:#fff}
+.footer-social svg{width:22px;height:22px}
+.footer-col h4{color:#fff;font-family:var(--font-display);font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:14px}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footer-col a{color:#cfc4b6;font-size:.95rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid var(--line-dark);padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:.85rem;color:#a89c8c}
+
+/* ============================================================
+   STICKY МОБИЛЬНЫЙ CTA
+   ============================================================ */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:55;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(17,17,17,.97);backdrop-filter:blur(6px);box-shadow:0 -6px 20px rgba(0,0,0,.3)}
+.sticky-cta .btn{flex:1;min-height:46px;padding:.5em .7em;font-size:.78rem}
+
+/* ============================================================
+   АНИМАЦИИ ПОЯВЛЕНИЯ
+   ============================================================ */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}
+.reveal.d2{transition-delay:.16s}
+.reveal.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .ticker-track{animation:none}
+  *{transition-duration:.001ms!important;animation-duration:.001ms!important}
+}
+
+/* ============================================================
+   АДАПТИВ
+   ============================================================ */
+@media (max-width:920px){
+  .nav-links,.nav .btn{display:none}
+  .burger{display:block}
+  .nav{position:static}
+  .header-inner{position:relative}
+  .brand,.burger{position:relative;z-index:2}
+  /* Открытое меню — отдельная панель поверх контента, чтобы не сливалась с фоном */
+  .nav.open{
+    display:flex;flex-direction:column;align-items:stretch;gap:6px;
+    position:fixed;inset:0;z-index:1;
+    background:#201a15;
+    padding:84px 22px calc(28px + env(safe-area-inset-bottom));overflow-y:auto;
+  }
+  .nav.open .nav-links{display:flex;flex-direction:column;align-items:stretch;gap:2px;position:static;margin:0;padding:0;background:transparent;box-shadow:none;border-radius:0}
+  .nav.open .nav-links a{padding:16px 12px;border-radius:10px;font-size:1.18rem;border-bottom:1px solid var(--line-dark)}
+  .nav.open .nav-links li:last-child a{border-bottom:0}
+  .nav.open .btn{display:inline-flex;margin-top:16px;min-height:54px}
+  .sticky-cta{display:flex}
+}
+@media (min-width:620px){
+  .stats-grid{grid-template-columns:repeat(4,1fr)}
+  .merch-grid{grid-template-columns:repeat(3,1fr)}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .reviews{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .footer-top{grid-template-columns:1.6fr 1fr 1fr}
+}
+@media (min-width:980px){
+  .services-grid{grid-template-columns:repeat(3,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .courses-wrap{grid-template-columns:1.1fr .9fr}
+  .lead-wrap{grid-template-columns:.85fr 1.15fr}
+  .contacts-grid{grid-template-columns:1fr 1fr}
+  .reviews{grid-template-columns:repeat(3,1fr)}
+  .process{grid-template-columns:repeat(4,1fr)}
+  .map-frame{height:100%;min-height:420px}
+  .footer-top{grid-template-columns:2fr 1fr 1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ ФИРМЕННЫЙ ЗНАК-ЛАПА (инлайн-SVG symbol, перекрашивается currentColor) ============ -->
+<!-- заменить владельцу: если есть готовый логотип-лапа (SVG/PNG) — можно подставить вместо <use href="#paw"> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="paw" viewBox="0 0 100 100">
+    <path d="M50 50c15 0 28 9 28 22 0 14-12 22-28 22S22 86 22 72c0-13 13-22 28-22z"/>
+    <ellipse cx="23" cy="42" rx="8" ry="11" transform="rotate(-22 23 42)"/>
+    <ellipse cx="40" cy="30" rx="8.5" ry="12" transform="rotate(-9 40 30)"/>
+    <ellipse cx="60" cy="30" rx="8.5" ry="12" transform="rotate(9 60 30)"/>
+    <ellipse cx="77" cy="42" rx="8" ry="11" transform="rotate(22 77 42)"/>
+    <path d="M20 31l3-7 3 7z" transform="rotate(-22 23 28)"/>
+    <path d="M37 19l3-7 3 7z" transform="rotate(-9 40 16)"/>
+    <path d="M57 19l3-7 3 7z" transform="rotate(9 60 16)"/>
+    <path d="M74 31l3-7 3 7z" transform="rotate(22 77 28)"/>
+  </symbol>
+</svg>
+
+<!-- ===================== ШАПКА ===================== -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="В СИБИРИ РОС — на главную">
+      <span class="brand-mark"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">В СИБИРИ РОС</span>
+        <span class="brand-tag">Сибирский бренд · Тобольск</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <ul class="nav-links">
+        <li><a href="#merch">Мерч</a></li>
+        <li><a href="#about">О бренде</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#gallery">Работы</a></li>
+        <li><a href="#courses">Курсы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+      <a class="btn btn-rust" href="#lead">Оставить заявку</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-paw" aria-hidden="true"><svg class="paw"><use href="#paw"/></svg></div>
+  <div class="container hero-inner reveal">
+    <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Сибирский бренд одежды · г. Тобольск</span>
+    <h1 id="hero-title">Надень <span class="accent">свою землю</span></h1>
+    <p class="hero-sub">
+      «В СИБИРИ РОС» — сибирский бренд спортивно-деловой одежды из Тобольска и швейный цех-ателье под одним именем.
+      Мерч с тобольскими принтами и фирменной машинной вышивкой, индивидуальный пошив, ремонт, работа с мехом и кожей,
+      массовый пошив и курсы. Одежда, в которой видно, откуда ты.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-rust" href="#merch" data-cta="hero-merch"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Смотреть мерч</a>
+      <a class="btn btn-ghost-light" href="#lead" data-cta="hero-lead">Оставить заявку</a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Собственное производство</span>
+      <span class="badge"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Более 3000 заказов за 5 лет</span>
+      <span class="badge"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Экспресс-ремонт день в день</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== БРЕНД-ТИКЕР ===================== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="ticker-track">
+    <span class="ticker-seq">
+      <span class="ticker-item">В СИБИРИ РОС</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">ТОБОЛЬСК</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СИБИРСКИЙ ХАРАКТЕР</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СОЗДАДИМ ИСТОРИЮ ВМЕСТЕ</span><svg class="paw"><use href="#paw"/></svg>
+      <span class="ticker-item">В СИБИРИ РОС</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">ТОБОЛЬСК</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СИБИРСКИЙ ХАРАКТЕР</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СОЗДАДИМ ИСТОРИЮ ВМЕСТЕ</span><svg class="paw"><use href="#paw"/></svg>
+      <span class="ticker-item">В СИБИРИ РОС</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">ТОБОЛЬСК</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СИБИРСКИЙ ХАРАКТЕР</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СОЗДАДИМ ИСТОРИЮ ВМЕСТЕ</span><svg class="paw"><use href="#paw"/></svg>
+    </span>
+    <span class="ticker-seq" aria-hidden="true">
+      <span class="ticker-item">В СИБИРИ РОС</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">ТОБОЛЬСК</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СИБИРСКИЙ ХАРАКТЕР</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СОЗДАДИМ ИСТОРИЮ ВМЕСТЕ</span><svg class="paw"><use href="#paw"/></svg>
+      <span class="ticker-item">В СИБИРИ РОС</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">ТОБОЛЬСК</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СИБИРСКИЙ ХАРАКТЕР</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СОЗДАДИМ ИСТОРИЮ ВМЕСТЕ</span><svg class="paw"><use href="#paw"/></svg>
+      <span class="ticker-item">В СИБИРИ РОС</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">ТОБОЛЬСК</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СИБИРСКИЙ ХАРАКТЕР</span><svg class="paw"><use href="#paw"/></svg><span class="ticker-item">СОЗДАДИМ ИСТОРИЮ ВМЕСТЕ</span><svg class="paw"><use href="#paw"/></svg>
+    </span>
+  </div>
+</div>
+
+<!-- ===================== СТАТЫ ===================== -->
+<section class="stats" aria-label="Цифры о бренде" style="padding-top:clamp(34px,6vw,56px)">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat reveal"><div class="num">3000+</div><div class="lbl">заказов за 5 лет</div></div>
+      <div class="stat reveal d1"><div class="num">5,0</div><div class="lbl">рейтинг в VK<!-- заменить владельцу --></div></div>
+      <div class="stat reveal d2"><div class="num">2000+</div><div class="lbl">подписчиков в VK<!-- заменить владельцу --></div></div>
+      <div class="stat reveal d3"><div class="num">100%</div><div class="lbl">своё производство</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== МЕРЧ ===================== -->
+<section id="merch" aria-labelledby="merch-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Бренд · готовая одежда</span>
+      <h2 id="merch-title">Мерч «В Сибири рос»</h2>
+      <p>Носибельная гордость за Сибирь: принты «ТОБОЛЬСК», фирменная машинная вышивка лапы и премиум-материалы. Покупка — в нашем сообществе ВКонтакте.</p>
+    </div>
+
+    <!-- Карточки мерча. заменить владельцу: фото (.merch-media → <img>), цены, ссылки на товары -->
+    <div class="merch-grid">
+      <article class="merch-card reveal">
+        <div class="merch-media has-photo"><img src="tee-tobolsk.jpg" alt="Оверсайз-футболка «ТОБОЛЬСК» с принтом, лукбук бренда В Сибири рос в Тобольске" loading="lazy" /></div>
+        <div class="merch-body">
+          <div class="merch-tagline">Оверсайз · принт</div>
+          <h3>Футболка «ТОБОЛЬСК»</h3>
+          <p class="desc">Плотный хлопок, оверсайз-крой, крупный принт с названием родного города.</p>
+          <div class="merch-foot"><span class="price">от 3 000 ₽<!-- заменить владельцу --></span><a class="btn btn-rust" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-buy">Купить</a></div>
+        </div>
+      </article>
+
+      <article class="merch-card reveal d1">
+        <div class="merch-media has-photo"><img src="tee-wordmark.jpg" alt="Футболка «В СИБИРИ РОС» с принтом-вордмарком из сибирских фолк-мотивов" loading="lazy" /></div>
+        <div class="merch-body">
+          <div class="merch-tagline">Оверсайз · вышивка</div>
+          <h3>Футболка «В СИБИРИ РОС»</h3>
+          <p class="desc">Фирменный вордмарк и знак-лапа машинной вышивкой. Носишь — рассказываешь, откуда ты.</p>
+          <div class="merch-foot"><span class="price">от 3 000 ₽<!-- заменить владельцу --></span><a class="btn btn-rust" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-buy">Купить</a></div>
+        </div>
+      </article>
+
+      <article class="merch-card reveal d2">
+        <div class="merch-media"><svg class="paw rust" aria-hidden="true"><use href="#paw"/></svg></div>
+        <div class="merch-body">
+          <div class="merch-tagline">Аксессуар · вышивка</div>
+          <h3>Носки с лапой</h3>
+          <p class="desc">Вышитая лапа и вордмарк бренда. Маленькая деталь с характером — и отличный подарок.</p>
+          <div class="merch-foot"><span class="price">500 ₽<!-- заменить владельцу --></span><a class="btn btn-rust" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-buy">Купить</a></div>
+        </div>
+      </article>
+
+      <article class="merch-card reveal">
+        <div class="merch-media has-photo"><img src="jacket-folk.jpg" alt="Жакет с фолк-панелью в стиле городецкой росписи у Тобольского кремля" loading="lazy" /></div>
+        <div class="merch-body">
+          <div class="merch-tagline">Верхняя одежда</div>
+          <h3>Пальто с фолк-подкладом</h3>
+          <p class="desc">Верхняя одежда с подкладом в стиле городецкой росписи. Сибирский характер снаружи и внутри.</p>
+          <div class="merch-foot"><span class="price">цена по запросу<!-- заменить владельцу --></span><a class="btn btn-rust" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-buy">Купить</a></div>
+        </div>
+      </article>
+
+      <article class="merch-card reveal d1">
+        <div class="merch-media"><svg class="paw rust" aria-hidden="true"><use href="#paw"/></svg></div>
+        <div class="merch-body">
+          <div class="merch-tagline">Худи · вышивка</div>
+          <h3>Худи «Сибирский характер»</h3>
+          <p class="desc">Тёплое худи с вышивкой лапы. Про внутреннее тепло и созидательную энергию.</p>
+          <div class="merch-foot"><span class="price">от 4 500 ₽<!-- заменить владельцу --></span><a class="btn btn-rust" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-buy">Купить</a></div>
+        </div>
+      </article>
+
+      <article class="merch-card reveal d2">
+        <div class="merch-media"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg></div>
+        <div class="merch-body">
+          <div class="merch-tagline">Аксессуар</div>
+          <h3>Шопер «Сибирь»</h3>
+          <p class="desc">Плотный шопер с принтом и вышивкой. Берёшь с собой кусочек родного края.</p>
+          <div class="merch-foot"><span class="price">1 200 ₽<!-- заменить владельцу --></span><a class="btn btn-rust" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-buy">Купить</a></div>
+        </div>
+      </article>
+    </div>
+    <p class="merch-note">Полный ассортимент и наличие — в сообществе бренда <a href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="merch-vk">ВКонтакте</a>.</p>
+  </div>
+</section>
+
+<hr class="folk-band" aria-hidden="true" />
+
+<!-- ===================== МАНИФЕСТ ===================== -->
+<section id="about" class="bg-dark manifest" aria-labelledby="about-title">
+  <div class="manifest-paw" aria-hidden="true"><svg class="paw"><use href="#paw"/></svg></div>
+  <div class="container manifest-inner reveal">
+    <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> О бренде</span>
+    <h2 id="about-title">В Сибири <span class="accent">рос</span></h2>
+    <p class="lead">Сибирь — это масштаб души. А сибирский характер — не про суровые морозы, а про внутреннее тепло и созидательную энергию.</p>
+    <p>Мы создаём одежду, в которой можно носить свою землю. В каждом изделии — культурный код Тобольска: первого города Сибири, его кремля, фолк-узоров и историй, что рассказывают наши бабушки. Фирменный знак-лапа и вордмарк, собранный из сибирских мотивов, мы наносим машинной вышивкой — это и есть наша «трансляция территориальной принадлежности».</p>
+    <p>Бренд и швейный цех-ателье — одно дело одного автора. То же производство, что шьёт наш мерч, выполняет индивидуальный пошив, ремонт и большие заказы. Премиум-материалы, своя мастерская, внимание к каждой детали — и гордость за то, откуда мы.</p>
+    <div class="sign">
+      <svg class="paw" style="width:26px;height:26px;color:var(--rust)" aria-hidden="true"><use href="#paw"/></svg>
+      <span><b>Татьяна Погорелова</b> — основатель бренда и владелица ателье<!-- заменить владельцу: при желании добавить фото автора --></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== УСЛУГИ ===================== -->
+<section id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Ателье · услуги</span>
+      <h2 id="services-title">Швейный цех «В Сибири рос»</h2>
+      <p>То же производство, что шьёт наш мерч, работает с вашими заказами — от одной вещи на фигуру до партии для бренда.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 16M14.5 14.5 20 20M8.5 8.5l3 3"/></svg></div>
+        <h3>Индивидуальный пошив</h3>
+        <p>Женская и мужская одежда по вашим меркам: платья, костюмы, верхняя одежда, образы на особый случай. Точная посадка по фигуре.</p>
+        <a class="service-link" href="#lead">Записаться <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="service-card reveal d1">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3l7 7-9 9-7 0 0-7z"/><path d="M11 6l7 7"/><path d="M5 19l-2 2"/></svg></div>
+        <h3>Ремонт одежды</h3>
+        <p>Ремонт и реставрация любой сложности: подгонка, замена молний и подкладки, ушив и расставка. Экспресс-ремонт — день в день.</p>
+        <a class="service-link" href="#lead">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="service-card reveal d2">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9c2-3 5-4 8-4s6 1 8 4c-1 1.5-2 2-2 2s.5 5-1 8H7c-1.5-3-1-8-1-8S5 10.5 4 9z"/><path d="M9 7c.5 2 1 4 3 5"/></svg></div>
+        <h3>Мех и кожа</h3>
+        <p>Сложные материалы, с которыми берутся не все. Пошив, ремонт и переделка изделий из меха и кожи: куртки, шубы, дублёнки.</p>
+        <a class="service-link" href="#lead">Обсудить заказ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8l9-5 9 5-9 5-9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
+        <h3>Массовый пошив от 10 ед.</h3>
+        <p>Партии для брендов, команд, компаний и сувенирки. Единый стандарт качества, повторяемость лекал, машинная вышивка логотипа.</p>
+        <a class="service-link" href="#lead">Запросить расчёт <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="service-card reveal d1">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 3 3 6 3s6-2 6-3v-5"/></svg></div>
+        <h3>Курсы кройки и шитья</h3>
+        <p>Оффлайн-обучение в Тобольске — от первых стежков до готового изделия. Небольшие группы, живая практика, реальный результат.</p>
+        <a class="service-link" href="#courses">О курсах <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="service-card reveal d2">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4v16M4 4h13l-2 4 2 4H4"/></svg></div>
+        <h3>Своя задача?</h3>
+        <p>Расскажите, что нужно — подскажем, возьмёмся ли и сколько займёт. От сценических костюмов до текстиля для дома и корпоративной формы.</p>
+        <a class="service-link" href="#lead">Спросить мастера <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+    <p class="services-bridge"><b>Бренд и ателье — одна команда.</b> Заказывая пошив, вы работаете с тем же производством, что создаёт наш мерч.</p>
+  </div>
+</section>
+
+<!-- ===================== ПОЧЕМУ МЫ ===================== -->
+<section id="why" class="bg-dark" aria-labelledby="why-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Почему мы</span>
+      <h2 id="why-title">Сделано в Сибири, сделано на совесть</h2>
+      <p>Без громких обещаний — конкретика, за которую нас выбирают снова и приводят земляков.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><div><h3>Собственное производство</h3><p>Свой швейный цех в Тобольске: контролируем качество на каждом этапе — от лекала до финальной вышивки.</p></div></div>
+      <div class="why-item reveal d1"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><div><h3>Премиум-материалы</h3><p>Плотный хлопок, добротная фурнитура и ткани, которые приятно носить и не стыдно показать.</p></div></div>
+      <div class="why-item reveal d2"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><div><h3>Фирменная машинная вышивка</h3><p>Знак-лапа и вордмарк — машинной вышивкой. Узнаваемая деталь бренда и аккуратная отделка заказов.</p></div></div>
+      <div class="why-item reveal"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><div><h3>Посадка по фигуре</h3><p>Снимаем мерки и доводим вещь на примерках. Вы получаете одежду, которая сидит именно на вас.</p></div></div>
+      <div class="why-item reveal d1"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><div><h3>Беремся за сложное</h3><p>Мех, кожа, нестандартные задачи и срочный ремонт день в день — там, где берутся не все.</p></div></div>
+      <div class="why-item reveal d2"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><div><h3>Опыт более 3000 заказов</h3><p>За 5 лет работы — тысячи довольных клиентов и рейтинг 5,0 в VK.<!-- заменить владельцу --></p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ГАЛЕРЕЯ ===================== -->
+<section id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Лукбук и работы</span>
+      <h2 id="gallery-title">Галерея</h2>
+      <p>Мерч, лукбук и работы мастерской. Нажмите на фото, чтобы рассмотреть ближе.</p>
+    </div>
+    <!-- заменить владельцу: заглушки .ph → <img src alt>, подпись хранится в data-cap -->
+    <div class="gallery" id="gallery-grid">
+      <button class="gallery-item" data-cap="Футболка «ТОБОЛЬСК», оверсайз — лукбук бренда"><img src="tee-tobolsk.jpg" alt="Оверсайз-футболка «ТОБОЛЬСК», лукбук бренда В Сибири рос" loading="lazy" /><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4M9 11h4M11 9v4"/></svg></span></button>
+      <button class="gallery-item" data-cap="Принт «В СИБИРИ РОС» из сибирских фолк-мотивов"><img src="tee-wordmark.jpg" alt="Чёрная футболка с принтом-вордмарком «В СИБИРИ РОС» из фолк-символов" loading="lazy" /><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4M9 11h4M11 9v4"/></svg></span></button>
+      <button class="gallery-item" data-cap="Коллекция футболок с тобольскими принтами"><img src="tees-flatlay.jpg" alt="Коллекция футболок «В СИБИРИ РОС» и «ТОБОЛЬСК» с принтами" loading="lazy" /><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4M9 11h4M11 9v4"/></svg></span></button>
+      <button class="gallery-item" data-cap="Жакет с фолк-панелью у Тобольского кремля"><img src="jacket-folk.jpg" alt="Жакет с фолк-панелью в стиле городецкой росписи у Тобольского кремля" loading="lazy" /><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4M9 11h4M11 9v4"/></svg></span></button>
+      <button class="gallery-item" data-cap="Партия формы для команды — массовый пошив"><span class="ph t5"><span class="ph-cap">Опт · форма</span><svg class="paw" aria-hidden="true"><use href="#paw"/></svg></span><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4M9 11h4M11 9v4"/></svg></span></button>
+      <button class="gallery-item" data-cap="Верхняя одежда с фолк-подкладом"><span class="ph t6"><span class="ph-cap">Пальто · фолк</span><svg class="paw" aria-hidden="true"><use href="#paw"/></svg></span><span class="gallery-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4M9 11h4M11 9v4"/></svg></span></button>
+    </div>
+    <p class="gallery-note">Изображения — фирменные заглушки. <!-- заменить владельцу: реальные фото лукбука и работ --> Скоро здесь появятся настоящие кадры.</p>
+  </div>
+</section>
+
+<!-- ===================== КУРСЫ ===================== -->
+<section id="courses" aria-labelledby="courses-title">
+  <div class="container">
+    <div class="courses-wrap">
+      <div class="reveal">
+        <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Обучение</span>
+        <h2 id="courses-title">Курсы кройки и шитья</h2>
+        <p>Хотите шить сами — для себя или как новое дело? На оффлайн-курсах в Тобольске вы пройдёте путь от первых стежков до готового изделия рядом с практикующими мастерами бренда.</p>
+        <ul class="courses-list">
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><span><b>Для кого:</b> <span>новички с нуля и те, кто хочет шить увереннее и аккуратнее.</span></span></li>
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><span><b>Что освоите:</b> <span>мерки, построение и раскрой лекал, работа на машинке, обработка узлов, сборка изделия.</span></span></li>
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><span><b>Формат:</b> <span>небольшие группы, много практики. <!-- заменить владельцу: расписание, длительность, стоимость -->Расписание и стоимость — уточняйте, мест немного.</span></span></li>
+          <li><svg class="paw" aria-hidden="true"><use href="#paw"/></svg><span><b>Результат:</b> <span>уверенно шьёте сами и уносите готовую вещь, сделанную своими руками.</span></span></li>
+        </ul>
+      </div>
+      <div class="courses-card reveal d1">
+        <h3>Записаться на курс</h3>
+        <p>Оставьте заявку — расскажем про ближайший набор, формат и условия и подберём удобное время.</p>
+        <a class="btn btn-rust" href="#lead" data-cta="courses-lead">Записаться на курс</a>
+        <a class="btn btn-ghost-light" href="https://vk.com/prostyle_tob" target="_blank" rel="noopener" data-cta="courses-vk" style="margin-top:12px">Спросить в VK</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ПРОЦЕСС ===================== -->
+<section id="process" class="bg-dark" aria-labelledby="process-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Просто и понятно</span>
+      <h2 id="process-title">Как мы работаем</h2>
+      <p>Четыре шага — от первого сообщения до готовой вещи в руках.</p>
+    </div>
+    <div class="process">
+      <div class="process-step reveal" style="background:#1d1814;border-color:var(--line-dark)"><span class="step-no">1</span><h3 style="color:#fff">Заявка</h3><p style="color:#cfc4b6">Пишете нам — через форму, в VK или по телефону. Коротко описываете задачу.</p></div>
+      <div class="process-step reveal d1" style="background:#1d1814;border-color:var(--line-dark)"><span class="step-no">2</span><h3 style="color:#fff">Консультация и замеры</h3><p style="color:#cfc4b6">Обсуждаем идею, материалы и сроки, снимаем мерки, ориентируем по стоимости.</p></div>
+      <div class="process-step reveal d2" style="background:#1d1814;border-color:var(--line-dark)"><span class="step-no">3</span><h3 style="color:#fff">Пошив / работа</h3><p style="color:#cfc4b6">Кроим и шьём в мастерской, держим стандарт качества, зовём на примерку.</p></div>
+      <div class="process-step reveal d3" style="background:#1d1814;border-color:var(--line-dark)"><span class="step-no">4</span><h3 style="color:#fff">Примерка и выдача</h3><p style="color:#cfc4b6">Финальная примерка, правки по посадке — и вы забираете готовую вещь.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ОТЗЫВЫ ===================== -->
+<section id="reviews" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Отзывы</span>
+      <h2 id="reviews-title">Что говорят клиенты</h2>
+    </div>
+    <div class="reviews-rating reveal">
+      <span class="big">5,0</span>
+      <span class="stars" aria-label="Рейтинг 5 из 5">★★★★★</span>
+      <span class="sub">средняя оценка в VK<!-- заменить владельцу --></span>
+    </div>
+    <!-- заменить владельцу: реальные отзывы клиентов -->
+    <div class="reviews">
+      <article class="review-card reveal"><div class="review-stars">★★★★★</div><p class="review-text">«Заказывала платье по фигуре — на примерке всё довели до идеала. Видно, что делают с душой. А ещё купила футболку с лапой, ношу с гордостью!»</p><div class="review-author"><div class="review-avatar">А</div><div><div class="review-name">Анна</div><div class="review-role">Пошив · мерч</div></div></div></article>
+      <article class="review-card reveal d1"><div class="review-stars">★★★★★</div><p class="review-text">«Принёс кожаную куртку, которую не брали в других местах. Починили аккуратно и быстро, буквально день в день. Рекомендую.»</p><div class="review-author"><div class="review-avatar">Д</div><div><div class="review-name">Дмитрий</div><div class="review-role">Ремонт · кожа</div></div></div></article>
+      <article class="review-card reveal d2"><div class="review-stars">★★★★★</div><p class="review-text">«Ходила на курсы — объясняют спокойно и понятно, много практики. Ушла с готовой вещью и желанием шить дальше.»</p><div class="review-author"><div class="review-avatar">М</div><div><div class="review-name">Марина</div><div class="review-role">Курсы кройки и шитья</div></div></div></article>
+    </div>
+    <div class="reviews-cta"><a class="btn btn-outline" href="https://vk.com/prostyle_tob" target="_blank" rel="noopener" data-cta="reviews-vk">Читать отзывы в VK</a></div>
+  </div>
+</section>
+
+<hr class="folk-band" aria-hidden="true" />
+
+<!-- ===================== ФОРМА ===================== -->
+<section id="lead" class="bg-dark" aria-labelledby="lead-title">
+  <div class="container">
+    <div class="lead-wrap">
+      <div class="lead-intro reveal">
+        <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Заявка</span>
+        <h2 id="lead-title">Создадим историю вместе</h2>
+        <p>Опишите задачу: пошив, ремонт, мех и кожа, массовый пошив, курсы — или вопрос по мерчу. Ответим, сориентируем по срокам и стоимости и поможем начать.</p>
+        <div class="contacts-mini">
+          <a href="tel:+79129908381" data-cta="lead-tel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> +7 (912) 990-83-81</a>
+          <a href="https://vk.com/id290605991" target="_blank" rel="noopener" data-cta="lead-vk-link"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.2c-5.4 0-8.8-3.8-8.9-10h2.7c.1 4.6 2.2 6.5 3.8 6.9V7.2h2.6v3.8c1.6-.2 3.3-2 3.9-3.8h2.5c-.4 2.2-2 4-3.2 4.7 1.2.6 3 2.2 3.7 5.1h-2.8c-.5-1.8-2-3.2-4.1-3.4v3.4h-.3z"/></svg> Написать в VK</a>
+        </div>
+      </div>
+
+      <form class="lead-form reveal d1" id="lead-form" novalidate>
+        <div class="field">
+          <label for="f-name">Имя <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="f-name" name="name" autocomplete="name" maxlength="60" required placeholder="Как к вам обращаться" />
+          <div class="error-msg">Пожалуйста, укажите имя.</div>
+        </div>
+        <div class="field">
+          <label for="f-contact">Телефон или контакт <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="f-contact" name="contact" autocomplete="tel" maxlength="80" required placeholder="+7 (___) ___-__-__ или ссылка на VK" />
+          <div class="hint">Куда вам удобнее ответить: телефон, VK или другой мессенджер.</div>
+          <div class="error-msg">Укажите телефон или контакт для связи.</div>
+        </div>
+        <div class="field">
+          <label for="f-service">Что вас интересует</label>
+          <select id="f-service" name="service">
+            <option value="Пошив женской одежды">Пошив женской одежды</option>
+            <option value="Пошив мужской одежды">Пошив мужской одежды</option>
+            <option value="Ремонт одежды">Ремонт одежды</option>
+            <option value="Мех и кожа">Мех и кожа</option>
+            <option value="Массовый пошив (от 10 ед.)">Массовый пошив (от 10 ед.)</option>
+            <option value="Курсы кройки и шитья">Курсы кройки и шитья</option>
+            <option value="Вопрос по мерчу">Вопрос по мерчу</option>
+            <option value="Другое / не определился">Другое / не определился</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message">Сообщение и детали</label>
+          <textarea id="f-message" name="message" maxlength="1000" placeholder="Что нужно сделать, сроки, пожелания по ткани и фасону…"></textarea>
+          <div class="hint"><span id="msg-count">0</span> / 1000</div>
+        </div>
+        <!-- honeypot -->
+        <div class="hp-field" aria-hidden="true"><label for="f-company">Не заполняйте это поле</label><input type="text" id="f-company" name="company" tabindex="-1" autocomplete="off" /></div>
+        <button type="submit" class="btn btn-rust form-submit" id="lead-submit" data-cta="lead-submit">Отправить заявку</button>
+        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+        <p class="form-consent">Нажимая «Отправить», вы соглашаетесь на обработку контактных данных для ответа на заявку. Мы не передаём их третьим лицам.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== КОНТАКТЫ ===================== -->
+<section id="contacts" aria-labelledby="contacts-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg> Контакты</span>
+      <h2 id="contacts-title">Как нас найти</h2>
+      <p>Приходите в мастерскую, звоните или пишите в VK — как вам удобнее.</p>
+    </div>
+    <div class="contacts-grid">
+      <div class="reveal">
+        <ul class="contact-list">
+          <li>
+            <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <div><div class="c-label">Телефон (Дизайнер)</div><a href="tel:+79129908381" data-cta="contacts-tel">+7 (912) 990-83-81</a></div>
+          </li>
+          <li>
+            <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.2-7-10a7 7 0 0 1 14 0c0 4.8-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg></span>
+            <div><div class="c-label">Адрес</div><span class="c-value">15 микрорайон, дом 26, офис 1, г. Тобольск</span></div>
+          </li>
+          <li>
+            <span class="contact-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div>
+              <div class="c-label">Часы работы</div>
+              <!-- заменить владельцу: уточнить график; учесть летний режим (май–август) -->
+              <div class="hours-table">
+                <span class="day">Пн — Пт</span><span>10:00 — 19:00</span>
+                <span class="day">Суббота</span><span>10:00 — 16:00</span>
+                <span class="day">Воскресенье</span><span>по записи</span>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="contact-ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.2c-5.4 0-8.8-3.8-8.9-10h2.7c.1 4.6 2.2 6.5 3.8 6.9V7.2h2.6v3.8c1.6-.2 3.3-2 3.9-3.8h2.5c-.4 2.2-2 4-3.2 4.7 1.2.6 3 2.2 3.7 5.1h-2.8c-.5-1.8-2-3.2-4.1-3.4v3.4h-.3z"/></svg></span>
+            <div>
+              <div class="c-label">ВКонтакте</div>
+              <div class="contact-buttons">
+                <a class="btn btn-rust" href="https://vk.com/id290605991" target="_blank" rel="noopener" data-cta="contacts-vk-msg">Написать в VK</a>
+                <a class="btn btn-outline" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="contacts-vk-brand">Бренд</a>
+                <a class="btn btn-outline" href="https://vk.com/prostyle_tob" target="_blank" rel="noopener" data-cta="contacts-vk-atelier">Ателье</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="reveal d1">
+        <!-- заменить владельцу: точная карта с метки через constructor.yandex.ru -->
+        <iframe class="map-frame" title="Карта: 15 микрорайон, дом 26, Тобольск"
+          src="https://yandex.ru/map-widget/v1/?text=%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%2C%20%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D0%A2%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%2C%2015%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%2026&z=16"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== ПОДВАЛ ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="В СИБИРИ РОС">
+          <span class="brand-mark"><svg class="paw" aria-hidden="true"><use href="#paw"/></svg></span>
+          <span class="brand-text"><span class="brand-name">В СИБИРИ РОС</span><span class="brand-tag">Сибирский бренд · Тобольск</span></span>
+        </a>
+        <p>Сибирский бренд одежды и швейный цех-ателье из Тобольска. Мерч, индивидуальный пошив, ремонт, мех и кожа, массовый пошив и курсы.</p>
+        <div class="footer-social">
+          <a href="https://vk.com/vsibiriros" target="_blank" rel="noopener" aria-label="Сообщество бренда ВКонтакте"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.2c-5.4 0-8.8-3.8-8.9-10h2.7c.1 4.6 2.2 6.5 3.8 6.9V7.2h2.6v3.8c1.6-.2 3.3-2 3.9-3.8h2.5c-.4 2.2-2 4-3.2 4.7 1.2.6 3 2.2 3.7 5.1h-2.8c-.5-1.8-2-3.2-4.1-3.4v3.4h-.3z"/></svg></a>
+          <a href="https://vk.com/prostyle_tob" target="_blank" rel="noopener" aria-label="Сообщество ателье ВКонтакте"><svg class="paw" aria-hidden="true" style="width:22px;height:22px"><use href="#paw"/></svg></a>
+          <a href="tel:+79129908381" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Навигация</h4><ul><li><a href="#merch">Мерч</a></li><li><a href="#about">О бренде</a></li><li><a href="#services">Услуги</a></li><li><a href="#gallery">Работы</a></li><li><a href="#courses">Курсы</a></li></ul></div>
+      <div class="footer-col"><h4>ВКонтакте</h4><ul><li><a href="https://vk.com/vsibiriros" target="_blank" rel="noopener">Бренд (vsibiriros)</a></li><li><a href="https://vk.com/prostyle_tob" target="_blank" rel="noopener">Ателье (prostyle_tob)</a></li><li><a href="https://vk.com/id290605991" target="_blank" rel="noopener">Написать в VK</a></li></ul></div>
+      <div class="footer-col"><h4>Контакты</h4><ul><li><a href="tel:+79129908381">+7 (912) 990-83-81</a></li><li><span style="color:#cfc4b6">15 мкр, д. 26, офис 1</span></li><li><span style="color:#cfc4b6">г. Тобольск</span></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> «В СИБИРИ РОС». Сибирский бренд одежды · ателье, г. Тобольск.</span>
+      <span>Создадим историю вместе</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky CTA для мобайла -->
+<div class="sticky-cta">
+  <a class="btn btn-rust" href="#lead" data-cta="sticky-lead">Заявка</a>
+  <a class="btn btn-ghost-light" href="https://vk.com/vsibiriros" target="_blank" rel="noopener" data-cta="sticky-merch">Купить в VK</a>
+</div>
+
+<!-- Лайтбокс -->
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+  <figure class="lightbox-figure">
+    <div class="lightbox-stage" id="lightbox-stage"></div>
+    <figcaption class="lightbox-cap" id="lightbox-cap"></figcaption>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Предыдущая"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Следующая"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l6 6-6 6"/></svg></button>
+  </figure>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* Шапка при скролле */
+  var header = document.querySelector('.site-header');
+  var onScroll = function(){ header.classList.toggle('scrolled', window.scrollY > 30); };
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  /* Бургер */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  var closeMenu = function(){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); burger.setAttribute('aria-label','Открыть меню'); document.body.style.overflow=''; };
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true':'false');
+    burger.setAttribute('aria-label', open ? 'Закрыть меню':'Открыть меню');
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  nav.addEventListener('click', function(e){ if (e.target.closest('a')) closeMenu(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeMenu(); });
+
+  /* Логотип «В СИБИРИ РОС» → всегда на самый верх страницы */
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#top"]'), function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      closeMenu();
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top:0, behavior: reduce ? 'auto' : 'smooth' });
+      if (history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+    });
+  });
+
+  /* Reveal */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else { revealEls.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* Счётчик символов */
+  var msg = document.getElementById('f-message');
+  var msgCount = document.getElementById('msg-count');
+  if (msg && msgCount) msg.addEventListener('input', function(){ msgCount.textContent = String(msg.value.length); });
+
+  /* ===== Лайтбокс ===== */
+  var items = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
+  var lb = document.getElementById('lightbox');
+  var lbStage = document.getElementById('lightbox-stage');
+  var lbCap = document.getElementById('lightbox-cap');
+  var lbClose = document.getElementById('lightbox-close');
+  var lbPrev = document.getElementById('lightbox-prev');
+  var lbNext = document.getElementById('lightbox-next');
+  var current = 0, lastFocused = null;
+
+  function renderSlide(idx){
+    current = (idx + items.length) % items.length;
+    var item = items[current];
+    var cap = item.getAttribute('data-cap') || '';
+    lbCap.textContent = cap; // textContent — анти-XSS
+    while (lbStage.firstChild) lbStage.removeChild(lbStage.firstChild);
+    var realImg = item.querySelector('img');
+    if (realImg){
+      var img = document.createElement('img');
+      img.src = realImg.getAttribute('src');
+      img.alt = realImg.getAttribute('alt') || cap;
+      lbStage.appendChild(img);
+    } else {
+      var ph = item.querySelector('.ph');
+      var clone = document.createElement('div');
+      clone.className = (ph ? ph.className : 'ph');
+      clone.style.position='absolute'; clone.style.inset='0';
+      var use = document.createElementNS('http://www.w3.org/2000/svg','svg');
+      use.setAttribute('class','paw'); use.style.width='34%'; use.style.height='auto';
+      var u = document.createElementNS('http://www.w3.org/2000/svg','use');
+      u.setAttribute('href','#paw'); use.appendChild(u);
+      clone.appendChild(use);
+      lbStage.appendChild(clone);
+    }
+  }
+  function openLightbox(idx){ lastFocused = document.activeElement; renderSlide(idx); lb.classList.add('open'); lb.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden'; lbClose.focus(); }
+  function closeLightbox(){ lb.classList.remove('open'); lb.setAttribute('aria-hidden','true'); document.body.style.overflow=''; if (lastFocused && lastFocused.focus) lastFocused.focus(); }
+
+  items.forEach(function(item,i){ item.addEventListener('click', function(){ openLightbox(i); }); });
+  lbClose.addEventListener('click', closeLightbox);
+  lbPrev.addEventListener('click', function(){ renderSlide(current-1); });
+  lbNext.addEventListener('click', function(){ renderSlide(current+1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLightbox(); });
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    else if (e.key === 'ArrowLeft') renderSlide(current-1);
+    else if (e.key === 'ArrowRight') renderSlide(current+1);
+  });
+
+  /* ===== Форма ===== */
+  var form = document.getElementById('lead-form');
+  var submitBtn = document.getElementById('lead-submit');
+  var statusBox = document.getElementById('form-status');
+  var VK_URL='https://vk.com/id290605991', TEL='+7 (912) 990-83-81', TEL_HREF='tel:+79129908381';
+  var LAST_KEY='_vsr_last_submit', MIN_INTERVAL=20000;
+
+  function setFieldError(id, has){ var f=document.getElementById(id).closest('.field'); if (f) f.classList.toggle('invalid', has); }
+
+  function showStatus(type, text, fallback){
+    statusBox.className='form-status show '+type;
+    while (statusBox.firstChild) statusBox.removeChild(statusBox.firstChild);
+    var p=document.createElement('span'); p.textContent=text; statusBox.appendChild(p); // textContent — анти-XSS
+    if (fallback){
+      statusBox.appendChild(document.createElement('br'));
+      var ex=document.createElement('span'); ex.textContent='Напишите нам напрямую: '; statusBox.appendChild(ex);
+      var vk=document.createElement('a'); vk.href=VK_URL; vk.target='_blank'; vk.rel='noopener'; vk.textContent='Написать в VK'; statusBox.appendChild(vk);
+      var sep=document.createElement('span'); sep.textContent=' · '; statusBox.appendChild(sep);
+      var tel=document.createElement('a'); tel.href=TEL_HREF; tel.textContent=TEL; statusBox.appendChild(tel);
+    }
+  }
+  function validate(){
+    var ok=true;
+    if (form.name.value.trim().length < 2){ setFieldError('f-name',true); ok=false; } else setFieldError('f-name',false);
+    if (form.contact.value.trim().length < 3){ setFieldError('f-contact',true); ok=false; } else setFieldError('f-contact',false);
+    return ok;
+  }
+  ['f-name','f-contact'].forEach(function(id){ document.getElementById(id).addEventListener('input', function(){ setFieldError(id,false); }); });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (form.company && form.company.value.trim() !== ''){ showStatus('success','Спасибо! Ваша заявка отправлена.',false); form.reset(); return; }
+    if (!validate()){ showStatus('error','Проверьте, пожалуйста, поля: имя и контакт обязательны.',false); return; }
+    var now=Date.now(), last=0;
+    try { last=parseInt(sessionStorage.getItem(LAST_KEY)||'0',10); } catch(_){}
+    if (now-last < MIN_INTERVAL){ showStatus('error','Вы только что отправили заявку. Подождите немного перед повторной отправкой.',true); return; }
+
+    var payload={ name:form.name.value.trim().slice(0,60), contact:form.contact.value.trim().slice(0,80), service:form.service.value, message:form.message.value.trim().slice(0,1000), company:'' };
+    submitBtn.disabled=true; var orig=submitBtn.textContent; submitBtn.textContent='Отправляем…'; statusBox.className='form-status';
+
+    var ctrl=('AbortController' in window)?new AbortController():null;
+    var t=ctrl?setTimeout(function(){ ctrl.abort(); },12000):null;
+
+    fetch('/api/lead',{ method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload), signal:ctrl?ctrl.signal:undefined })
+    .then(function(res){ if (t) clearTimeout(t); if (!res.ok) throw new Error('bad status '+res.status); return res.json().catch(function(){ return {}; }); })
+    .then(function(){ try { sessionStorage.setItem(LAST_KEY,String(Date.now())); } catch(_){}; showStatus('success','Спасибо! Заявка отправлена — мы свяжемся с вами в ближайшее время.',false); form.reset(); if (msgCount) msgCount.textContent='0'; })
+    .catch(function(){ if (t) clearTimeout(t); showStatus('error','Не удалось отправить заявку автоматически.',true); })
+    .then(function(){ submitBtn.disabled=false; submitBtn.textContent=orig; });
+  });
+
+})();
+</script>
+</body>
+</html>
